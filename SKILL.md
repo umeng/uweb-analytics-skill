@@ -22,7 +22,7 @@ Trigger this skill when the user wants any of:
 ## Prerequisites (ask the user if missing)
 
 1. A U-Web **site id** (`siteid`). It is the `id=` value inside the tracking snippet URL,
-   e.g. `z_stat.php?id=1279776877` → siteid is `1279776877`.
+   e.g. `z_stat.php?id=YOUR_SITE_ID` → siteid is `YOUR_SITE_ID`.
    Get it from the U-Web console: register at https://www.umeng.com/web →
    工作台【站点列表】add a site → copy from【统计代码】.
 2. Whether the target is a **multi-page site** (each HTML page) or a **single-page app**
