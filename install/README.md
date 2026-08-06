@@ -59,8 +59,8 @@ correct snippet and `_czc` calls.
 
 ## Verify it works
 
-Ask your assistant: “在我的网站里接入友盟 U-Web，站点 id 用 12345678，这是一个 React SPA”.
+Ask your assistant: “在我的网站里接入友盟 U-Web，站点 id 使用占位符 YOUR_SITE_ID（不要生成真实 ID），这是一个 React SPA”.
 A correctly-loaded skill will:
-- place the `s4.cnzz.com/z_stat.php?id=12345678&web_id=12345678` script before `</body>`,
+- place the `s4.cnzz.com/z_stat.php?id=YOUR_SITE_ID&web_id=YOUR_SITE_ID` script before `</body>`,
 - use `window._czc.push([...])` guarded calls,
 - report route-change page views with `_trackPageview` **and skip the first one**.
